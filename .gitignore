@@ -1,0 +1,25 @@
+# Environments (Môi trường ảo)
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache & compiled files (File tạm Python)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code & Editor configs (Cấu hình riêng của trình soạn thảo)
+.vscode/
+.idea/
+
+# Distribution / packaging (Các file build đóng gói exe/wheel)
+build/
+dist/
+*.egg-info/
+
+# Operating System files (File rác hệ điều hành)
+Thumbs.db
+Desktop.ini
+.DS_Store
